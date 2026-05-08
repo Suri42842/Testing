@@ -1,0 +1,5 @@
+tests\RegisterTest.class
+tests\WishlistTest.class
+tests\SearchTest.class
+tests\CartTest.class
+tests\LoginTest.class
